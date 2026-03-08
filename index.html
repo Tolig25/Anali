@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="theme-color" content="#22c55e" />
+    <meta name="background-color" content="#0a0a0a" />
+    <meta name="description" content="TLG AI - Yapay zeka destekli hisse senedi analiz ve takip platformu. BIST ve US hisseleri için detaylı analizler." />
+    <meta name="keywords" content="hisse senedi, borsa, bist 100, bist 30, yatırım, analiz, teknik analiz, temel analiz" />
+    <meta name="author" content="TLG AI" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icon-192x192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TLG AI" />
+    
+    <!-- Mobile -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="TLG AI" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="TLG AI - Hisse Senedi Analiz Platformu" />
+    <meta property="og:description" content="Yapay zeka destekli hisse senedi analiz ve takip platformu" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tlgai.com" />
+    <meta property="og:image" content="/icon-512x512.png" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TLG AI - Hisse Senedi Analiz Platformu" />
+    <meta name="twitter:description" content="Yapay zeka destekli hisse senedi analiz ve takip platformu" />
+    <meta name="twitter:image" content="/icon-512x512.png" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <title>TLG AI - Hisse Senedi Analiz Platformu</title>
+    
+    <style>
+      /* Critical CSS for faster initial render */
+      html {
+        background-color: #0a0a0a;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        background-color: #0a0a0a;
+        color: #ffffff;
+        min-height: 100vh;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      /* Loading spinner */
+      .loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid rgba(34, 197, 94, 0.3);
+        border-top-color: #22c55e;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading">
+        <div class="spinner"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- NoScript warning -->
+    <noscript>
+      <div style="padding: 20px; text-align: center;">
+        <h1>JavaScript Gerekli</h1>
+        <p>TLG AI çalışmak için JavaScript'e ihtiyaç duyar. Lütfen tarayıcınızda JavaScript'i etkinleştirin.</p>
+      </div>
+    </noscript>
+  </body>
+</html>
